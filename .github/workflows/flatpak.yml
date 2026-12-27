@@ -1,27 +1,36 @@
 name: Flatpak
 
 on:
-  # Every pushed branch gets a phone bundle (download it from the run's
-  # Artifacts).
+  # Every pushed branch gets a bundle for PCs and one for phones (download
+  # them from the run's Artifacts).
   push:
   workflow_dispatch:
 
 jobs:
   flatpak:
-    # Phones only: aarch64, built natively on GitHub's Arm runner.
-    name: Flatpak (aarch64)
+    # x86_64 for PCs and laptops, aarch64 for phones; each built natively on
+    # a GitHub runner of that architecture.
+    name: Flatpak (${{ matrix.arch }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - arch: x86_64
+            runner: ubuntu-24.04
+          - arch: aarch64
+            runner: ubuntu-24.04-arm
     container:
       image: ghcr.io/flathub-infra/flatpak-github-actions:gnome-51
       options: --privileged
-    runs-on: ubuntu-24.04-arm
+    runs-on: ${{ matrix.runner }}
     steps:
       - uses: actions/checkout@v4
       - uses: flatpak/flatpak-github-actions/flatpak-builder@v6
         with:
-          bundle: docpaid-aarch64.flatpak
+          bundle: docpaid-${{ matrix.arch }}.flatpak
           manifest-path: build-aux/flatpak/io.github.woidboy.Docpaid.yml
-          cache-key: flatpak-builder-${{ github.sha }}
-          arch: aarch64
+          cache-key: flatpak-builder-${{ matrix.arch }}-${{ github.sha }}
+          arch: ${{ matrix.arch }}
 
   tests:
     name: Database tests

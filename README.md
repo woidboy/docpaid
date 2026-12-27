@@ -94,9 +94,9 @@ flatpak build-bundle --arch=aarch64 --runtime-repo=https://dl.flathub.org/repo/f
   repo docpaid-aarch64.flatpak io.github.woidboy.Docpaid
 ```
 
-The GitHub Actions workflow in `.github/workflows/flatpak.yml` builds the
-aarch64 bundle for phones on every pushed branch, on GitHub's native Arm
-runner, and uploads it as an artifact.
+The GitHub Actions workflow in `.github/workflows/flatpak.yml` builds an
+x86_64 bundle for PCs and an aarch64 bundle for phones on every pushed branch,
+each on a GitHub runner of that architecture, and uploads them as artifacts.
 
 ## Where the data is stored
 
