@@ -1,0 +1,15 @@
+[Desktop Entry]
+Name=Docpaid
+GenericName=Medical Bills
+GenericName[de]=Arztrechnungen
+Comment=Verwaltung von Arztrechnungen und Erstattungen durch Beihilfe und PKV
+Comment[en]=Track medical bills and their reimbursement by Beihilfe and private health insurance
+Exec=docpaid
+Icon=io.github.woidboy.Docpaid
+Terminal=false
+Type=Application
+Categories=Office;Finance;GTK;GNOME;
+Keywords=arztrechnung;rechnung;arzt;doctor;invoice;bill;beihilfe;pkv;erstattung;selbstbehalt;medical;reimbursement;
+StartupNotify=true
+DBusActivatable=false
+X-Purism-FormFactor=Workstation;Mobile;

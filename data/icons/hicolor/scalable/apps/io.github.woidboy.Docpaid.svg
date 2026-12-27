@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- clipboard: GNOME Blue 4 with a Blue 5 bottom edge -->
+  <rect x="18" y="16" width="84" height="104" rx="10" fill="#1a5fb4"/>
+  <rect x="18" y="12" width="84" height="104" rx="10" fill="#1c71d8"/>
+
+  <!-- paper: GNOME Light 2 with a Light 3 bottom edge -->
+  <rect x="28" y="26" width="64" height="84" rx="4" fill="#deddda"/>
+  <rect x="28" y="24" width="64" height="84" rx="4" fill="#f6f5f4"/>
+
+  <!-- clip -->
+  <rect x="44" y="8" width="32" height="16" rx="5" fill="#5e5c64"/>
+  <rect x="44" y="6" width="32" height="16" rx="5" fill="#77767b"/>
+
+  <!-- medical cross -->
+  <path d="M53 38 h14 v12 h12 v14 h-12 v12 h-14 v-12 h-12 v-14 h12 z"
+        fill="#c01c28" stroke="#c01c28" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- two text lines: GNOME Light 5 -->
+  <g fill="#9a9996">
+    <rect x="38" y="86" width="24" height="5" rx="2.5"/>
+    <rect x="38" y="96" width="16" height="5" rx="2.5"/>
+  </g>
+
+  <!-- euro coin: GNOME Yellow 4 with a darker edge, Brown 4 euro sign -->
+  <circle cx="92" cy="97" r="23" fill="#c88800"/>
+  <circle cx="92" cy="93" r="23" fill="#f5c211"/>
+  <!-- the circle of the euro sign is concentric with the coin -->
+  <g fill="none" stroke="#865e3c" stroke-linecap="round" transform="translate(-2.05 0.0)">
+    <path d="M101.5 85.6 A10.5 10.5 0 1 0 101.5 100.4" stroke-width="4.5"/>
+    <path d="M81.5 90 H94.5 M81.5 96 H93" stroke-width="3.5"/>
+  </g>
+</svg>
