@@ -98,6 +98,10 @@ The GitHub Actions workflow in `.github/workflows/flatpak.yml` builds an
 x86_64 bundle for PCs and an aarch64 bundle for phones on every pushed branch,
 each on a GitHub runner of that architecture, and uploads them as artifacts.
 
+To publish a release, set the version in `meson.build` and the metainfo, then
+push a tag: `git tag v0.1.0 && git push origin v0.1.0`. The workflow builds
+both bundles and creates the GitHub release with them attached.
+
 ## Where the data is stored
 
 The database is `docpaid/rechnungen.db` below `$XDG_DATA_HOME`:
